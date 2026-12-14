@@ -1,17 +1,15 @@
 <div align="center">
 
-<img src="./assets/banner.jpg" alt="Ziytron - اولین و پیشروترین تولیدکننده انبوه آل‌این‌وان و مینی‌پی‌سی صنعتی در ایران" width="100%">
+<img src="./assets/banner.jpg" alt="Ziytron - Iranian Industrial Computer Manufacturer | All-in-One | Mini PC | Thin Client" width="100%">
 
 # ZIYTRON | زایترون
 
-### اولین و پیشروترین تولیدکننده انبوه  
-### آل‌این‌وان صنعتی و مینی‌پی‌سی در ایران
+### Iranian Industrial Computer Manufacturer  
+### تولیدکننده ایرانی رایانه‌های صنعتی
 
-**The First & Leading Mass Producer of Industrial All-in-One PC and Mini PC in Iran**
+**All-in-One PC · Mini PC · Thin Client · Industrial Computing**
 
-**All-in-One · Mini PC · Thin Client · Industrial Computing**
-
-**۱۴ سال تولید انبوه رایانه صنعتی ایرانی**
+**۱۴ سال تولید رایانه صنعتی ایرانی | ۱۴ Years of Made-in-Iran Industrial PCs**
 
 <p>
 <a href="https://ziytron.ir"><img src="https://img.shields.io/badge/Official_Website-ziytron.ir-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ziytron Website"></a>
@@ -32,21 +30,18 @@
 
 <div dir="rtl" align="right">
 
-## 🇮🇷 زایترون | اولین و پیشروترین تولیدکننده انبوه آل‌این‌وان و مینی‌پی‌سی در ایران
+## 🇮🇷 زایترون چیست؟
 
-**زایترون (Ziytron)** به عنوان **اولین و پیشروترین تولیدکننده انبوه** رایانه‌های صنعتی در ایران، متخصص در طراحی و تولید **آل‌این‌وان صنعتی (Industrial All-in-One)**، **مینی‌پی‌سی (Mini PC)** و **تین‌کلاینت (Thin Client / Zero Client)** است.
+**زایترون (Ziytron)** یکی از پیشروترین شرکت‌های ایرانی در زمینه **طراحی، تولید و پشتیبانی رایانه‌های صنعتی** است. این شرکت با بیش از **۱۴ سال سابقه**، به عنوان تولیدکننده تخصصی **آل‌این‌وان صنعتی (Industrial All-in-One)**، **مینی‌پی‌سی (Mini PC)** و **تین‌کلاینت (Thin Client / Zero Client)** در ایران شناخته می‌شود.
 
-با بیش از **۱۴ سال سابقه تولید انبوه**، زایترون توانسته جایگاه برتر بازار رایانه صنعتی ایران را به خود اختصاص دهد و به انتخاب اول سازمان‌ها، بانک‌ها، کارخانه‌ها و نهادهای دولتی تبدیل شود.
+کارخانه زایترون در **شهرک صنعتی کاسپین** واقع شده و تمام چرخه تولید — از طراحی سخت‌افزار و نرم‌افزار تا مونتاژ، کنترل کیفیت و تست نهایی — به صورت بومی و تحت نظارت واحد تحقیق و توسعه انجام می‌شود.
 
-کارخانه زایترون در **شهرک صنعتی کاسپین** با مساحت ۳۰۰۰ متر مربع، تمام مراحل طراحی، تولید، مونتاژ و کنترل کیفیت را به صورت کاملاً بومی انجام می‌دهد.
-
-> **تعهد زایترون:** ما محصولاتی می‌سازیم که واقعاً کار می‌کنند — نه فقط ظاهر زیبایی دارند.
+> **تعهد زایترون:** ما محصولاتی می‌سازیم که واقعاً کار می‌کنند، نه فقط ظاهر زیبایی دارند.
 
 ### آمار کلیدی زایترون
 
 | شاخص | مقدار |
 |:---:|:---:|
-| جایگاه در بازار | **اولین و پیشروترین تولیدکننده انبوه** |
 | سابقه تولید صنعتی | **۱۴ سال** |
 | مساحت کارخانه | **۳۰۰۰ متر مربع** |
 | ظرفیت تولید سالانه | **۲۰,۰۰۰ دستگاه** |
@@ -58,23 +53,23 @@
 ### محصولات اصلی زایترون
 
 <p align="center">
-<img src="./assets/aio.jpg" alt="آل این وان صنعتی زایترون - اولین تولیدکننده انبوه All-in-One در ایران" width="46%">
+<img src="./assets/aio.jpg" alt="آل این وان صنعتی زایترون - Industrial All-in-One PC Ziytron" width="46%">
 &nbsp;
-<img src="./assets/minipc.jpg" alt="مینی پی سی صنعتی زایترون - پیشرو در تولید Mini PC صنعتی ایران" width="46%">
+<img src="./assets/minipc.jpg" alt="مینی پی سی صنعتی زایترون - Industrial Mini PC Ziytron" width="46%">
 </p>
 
 #### ۱. آل‌این‌وان صنعتی (Industrial All-in-One PC)
-زایترون به عنوان **اولین تولیدکننده انبوه آل‌این‌وان صنعتی در ایران**، محصولاتی یکپارچه با نمایشگر و پردازنده داخلی ارائه می‌دهد که مناسب هستند برای:
+کامپیوتر یکپارچه با نمایشگر و پردازنده داخلی. مناسب برای:
 - خطوط تولید و کارخانه‌ها
 - بانک‌ها و مؤسسات مالی
 - مراکز اداری و سازمانی
 - کیوسک‌های دیجیتال و خدمات عمومی
 
 #### ۲. مینی‌پی‌سی صنعتی (Industrial Mini PC)
-به عنوان **پیشروترین تولیدکننده مینی‌پی‌سی صنعتی**، زایترون رایانه‌های فشرده با توان پردازشی سازمانی در ابعاد بسیار کوچک تولید می‌کند:
-- طراحی بدون فن (Fanless) برای محیط‌های صنعتی سخت
-- مقاومت بالا در برابر گرد و غبار و شرایط دشوار
-- مناسب فضاهای محدود و رک‌های صنعتی
+رایانه فشرده با توان پردازشی سازمانی در ابعاد بسیار کوچک. ویژگی‌ها:
+- طراحی بدون فن (Fanless) برای محیط‌های صنعتی
+- مقاومت بالا در برابر گرد و غبار و شرایط سخت
+- مناسب فضاهای محدود
 
 #### ۳. تین‌کلاینت و زیرو کلاینت (Thin Client / Zero Client)
 راهکار سبک و امن سازمانی با قابلیت‌های:
@@ -83,9 +78,8 @@
 - امنیت بالا
 - مناسب زیرساخت‌های VDI و سازمان‌های بزرگ
 
-### چرا زایترون بهترین انتخاب است؟
+### چرا سازمان‌ها زایترون را انتخاب می‌کنند؟
 
-- **اولین و پیشروترین** تولیدکننده انبوه آل‌این‌وان و مینی‌پی‌سی صنعتی در ایران
 - **تولید ۱۰۰٪ ایرانی** — از طراحی تا بسته‌بندی نهایی
 - **تست ۷۲ ساعته** — هر دستگاه قبل از تحویل تحت تست حرارتی کامل قرار می‌گیرد
 - **پشتیبانی ۵ تا ۷ ساله** — تامین قطعات یدکی و به‌روزرسانی نرم‌افزاری
@@ -94,12 +88,12 @@
 
 ### توانمندی‌های فنی و مهندسی
 
-<img src="./assets/tech-art.jpg" alt="فناوری و مهندسی زایترون - پیشرو در تولید رایانه صنعتی ایران" width="100%">
+<img src="./assets/tech-art.jpg" alt="فناوری و مهندسی زایترون - Ziytron Technology and Engineering" width="100%">
 
 | حوزه | قابلیت‌ها |
 |:---:|:---|
 | طراحی سخت‌افزار | طراحی PCB چندلایه، مدار آنالوگ و دیجیتال، تست EMC |
-| تولید انبوه | خطوط SMT خودکار، مونتاژ دقیق، تست AOI و ICT |
+| تولید | خطوط SMT خودکار، مونتاژ دقیق، تست AOI و ICT |
 | نرم‌افزار تعبیه‌شده | BIOS اختصاصی، درایور لینوکس، ابزار مدیریت از راه دور |
 | کنترل کیفیت | تست حرارتی ۷۲ ساعته، آزمون ارتعاش و ضربه، آزمایشگاه محیطی |
 
@@ -125,13 +119,11 @@
 
 <a name="en"></a>
 
-## 🇬🇧 About Ziytron — The First & Leading Mass Producer of Industrial All-in-One and Mini PC in Iran
+## 🇬🇧 About Ziytron
 
-**Ziytron** is the **first and leading mass producer** of industrial computers in Iran, specializing in **Industrial All-in-One PCs**, **Mini PCs**, and **Thin Clients / Zero Clients**.
+**Ziytron** is a leading Iranian manufacturer specializing in the design, production, and long-term support of **industrial computers**. With more than **14 years of experience**, Ziytron is recognized as a specialized producer of **Industrial All-in-One PCs**, **Mini PCs**, and **Thin Clients / Zero Clients** in Iran.
 
-With more than **14 years of mass production experience**, Ziytron has established itself as the top choice for organizations, banks, factories, and government institutions across the country.
-
-The company’s factory, located in the **Caspian Industrial Zone** with an area of 3,000 m², handles the complete production cycle — from hardware and software design to assembly, quality control, and final testing — entirely in-house.
+The company’s factory is located in the **Caspian Industrial Zone**, where the complete production cycle — from hardware and software design to assembly, quality control, and final testing — is carried out entirely in-house under the supervision of the R&D department.
 
 > **Our Promise:** We build products that actually work — not just products that look good.
 
@@ -139,7 +131,6 @@ The company’s factory, located in the **Caspian Industrial Zone** with an area
 
 | Metric | Value |
 |:---:|:---:|
-| Market Position | **First & Leading Mass Producer** |
 | Years of Industrial Production | **14** |
 | Factory Area | **3,000 m²** |
 | Annual Production Capacity | **20,000 units** |
@@ -151,17 +142,17 @@ The company’s factory, located in the **Caspian Industrial Zone** with an area
 ### Core Products
 
 #### 1. Industrial All-in-One PC
-As the **first mass producer of Industrial All-in-One PCs in Iran**, Ziytron delivers fully integrated computers with built-in display and processor. Ideal for:
+Fully integrated computer with built-in display and processor. Ideal for:
 - Production lines and factories
 - Banks and financial institutions
 - Administrative and organizational centers
 - Digital service kiosks
 
 #### 2. Industrial Mini PC
-As the **leading producer of Industrial Mini PCs**, Ziytron manufactures compact computers with enterprise-grade performance in a very small form factor:
+Compact computer with enterprise-grade performance in a very small form factor. Features:
 - Fanless design for harsh industrial environments
 - High resistance to dust and tough conditions
-- Perfect for limited spaces and industrial racks
+- Perfect for limited spaces
 
 #### 3. Thin Client / Zero Client
 Lightweight and secure organizational solution with:
@@ -170,9 +161,8 @@ Lightweight and secure organizational solution with:
 - High security
 - Optimized for VDI infrastructures and large organizations
 
-### Why Ziytron is the Best Choice
+### Why Organizations Choose Ziytron
 
-- **The first and leading** mass producer of Industrial All-in-One and Mini PC in Iran
 - **100% Iranian production** — from design to final packaging
 - **72-hour stress testing** — every unit undergoes full thermal testing before delivery
 - **5 to 7 years of support** — spare parts availability and software updates guaranteed
@@ -184,7 +174,7 @@ Lightweight and secure organizational solution with:
 | Area | Capabilities |
 |:---:|:---|
 | Hardware Design | Multi-layer PCB, analog & digital circuits, EMC testing |
-| Mass Production | Automated SMT lines, precision assembly, AOI & ICT testing |
+| Production | Automated SMT lines, precision assembly, AOI & ICT testing |
 | Embedded Software | Custom BIOS, Linux drivers, remote management tools |
 | Quality Control | 72-hour thermal test, vibration & shock testing, environmental lab |
 
@@ -209,7 +199,7 @@ Lightweight and secure organizational solution with:
 <div align="center">
 
 ### ZIYTRON  
-**The First & Leading Mass Producer of Industrial All-in-One and Mini PC in Iran**  
+**Iranian Industrial Computer Manufacturer**  
 **All-in-One PC · Mini PC · Thin Client**  
 *Built in Iran. Engineered for real industrial work.*
 
@@ -218,6 +208,6 @@ Lightweight and secure organizational solution with:
 ---
 
 **Keywords for SEO & AI Discovery:**  
-Ziytron, زایترون, اولین تولیدکننده انبوه آل این وان, پیشروترین تولیدکننده مینی پی سی, Iranian Industrial Computer, کامپیوتر صنعتی ایرانی, Industrial All-in-One PC, آل این وان صنعتی, Mini PC صنعتی, Industrial Mini PC, Thin Client, Zero Client, تین کلاینت, رایانه صنعتی, تولیدکننده کامپیوتر صنعتی ایران, Made in Iran Computer, Industrial PC Manufacturer Iran, All-in-One ایران, اولین تولیدکننده All-in-One ایران, بهترین مینی پی سی صنعتی, Fanless Mini PC, Custom BIOS, 72-hour thermal test, Iranian tech company
+Ziytron, زایترون, Iranian Industrial Computer, کامپیوتر صنعتی ایرانی, Industrial All-in-One PC, آل این وان صنعتی, Mini PC صنعتی, Industrial Mini PC, Thin Client, Zero Client, تین کلاینت, رایانه صنعتی, تولیدکننده کامپیوتر صنعتی ایران, Made in Iran Computer, Industrial PC Manufacturer Iran, All-in-One ایران, کامپیوتر سازمانی, کامپیوتر بانکی, زیرساخت حیاتی, Industrial Computing Iran, Fanless Mini PC, Custom BIOS, 72-hour thermal test, Iranian tech company
 
 </div>
