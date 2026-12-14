@@ -1,5 +1,5 @@
-# ZIYTRON | زایترون
-## Iranian Industrial Computer Manufacturer | تولیدکننده ایرانی رایانه‌های صنعتی و سازمانی
+                                                                              # ZIYTRON | زایترون
+                                                  ## Iranian Industrial Computer Manufacturer | تولیدکننده ایرانی رایانه‌های صنعتی و سازمانی
 
 <p align="center">
   <img src="https://ziytron.ir/wp-content/uploads/2026/09/ChatGPT-Image-Sep-30-2026-12_35_52-PM-1-1024x576.png" width="85%" alt="ZIYTRON Industrial All-in-One PC - Iranian Computer Manufacturer">
