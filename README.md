@@ -182,3 +182,4 @@ ISO 9001:2015 · CE · FCC · RoHS · IECEE · Iranian National Standards
 **Keywords:** زایترون, Ziytron, کامپیوتر صنعتی, آل این وان صنعتی, All-in-One صنعتی, مینی پی سی صنعتی, Mini PC, تین کلاینت, Thin Client, رایانه صنعتی ایرانی, تولیدکننده کامپیوتر صنعتی ایران, All-in-One ایران, Industrial PC Iran, Made in Iran Computer, Industrial All-in-One, Zero Client, بانک مرکزی, زیرساخت حیاتی, کامپیوتر سازمانی
 
 </div>
+
