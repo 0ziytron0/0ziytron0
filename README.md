@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/banner.jpg" alt="Ziytron - Iranian Industrial Computers" width="100%">
+
 # ZIYTRON | زایترون
 
 **تولیدکننده ایرانی رایانه‌های صنعتی**  
@@ -48,6 +50,12 @@
 
 ### محصولات اصلی
 
+<p align="center">
+<img src="./assets/aio.jpg" alt="آل‌این‌وان صنعتی زایترون" width="45%">
+&nbsp;
+<img src="./assets/minipc.jpg" alt="مینی‌پی‌سی صنعتی زایترون" width="45%">
+</p>
+
 | محصول | توضیح |
 |:---:|:---|
 | 🖥️ **آل‌این‌وان صنعتی (All-in-One)** | کامپیوتر یکپارچه با نمایشگر و پردازنده داخلی — مناسب خط تولید، بانک و مراکز اداری |
@@ -69,6 +77,8 @@
   از تنظیمات BIOS تا طراحی قاب اختصاصی و لوگو — هر نیاز سازمانی پوشش داده می‌شود.
 
 ### توانمندی‌های فنی
+
+<img src="./assets/tech-art.jpg" alt="فناوری و مهندسی زایترون" width="100%">
 
 | حوزه | قابلیت‌ها |
 |:---:|:---|
@@ -182,4 +192,5 @@ ISO 9001:2015 · CE · FCC · RoHS · IECEE · Iranian National Standards
 **Keywords:** زایترون, Ziytron, کامپیوتر صنعتی, آل این وان صنعتی, All-in-One صنعتی, مینی پی سی صنعتی, Mini PC, تین کلاینت, Thin Client, رایانه صنعتی ایرانی, تولیدکننده کامپیوتر صنعتی ایران, All-in-One ایران, Industrial PC Iran, Made in Iran Computer, Industrial All-in-One, Zero Client, بانک مرکزی, زیرساخت حیاتی, کامپیوتر سازمانی
 
 </div>
+
 
