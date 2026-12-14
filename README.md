@@ -1,23 +1,32 @@
+
+
 <div align="center">
 
-<img src="./assets/banner.jpg" alt="Ziytron - Iranian Industrial Computers" width="100%">
+<img src="./assets/banner.jpg" alt="ZIYTRON - Iranian Industrial Computer Manufacturer | زایترون تولیدکننده رایانه صنعتی ایران" width="100%">
 
 # ZIYTRON | زایترون
 
-**تولیدکننده ایرانی رایانه‌های صنعتی**  
-**Iranian Manufacturer of Industrial Computers**
+**تولیدکننده ایرانی رایانه‌های صنعتی و تجهیزات پردازشی سازمانی**
 
-**All-in-One · Mini PC · Thin Client**
+**Iranian Industrial Computer Manufacturer & Enterprise Computing Solutions Provider**
 
-**۱۴ سال تولید رایانه صنعتی ایرانی | ۱۴ Years of Industrial PC Manufacturing**
+**Industrial All-in-One · Mini PC · Thin Client · Zero Client**
+
+**۱۴ سال تجربه در طراحی، تولید و پشتیبانی رایانه‌های صنعتی ایرانی**
+
+**14 Years of Iranian Industrial Computer Manufacturing Experience**
+
+**هدف راهبردی زایترون: دستیابی به جایگاه نخست تولیدکنندگان رایانه صنعتی ایران**
+
+**Our Vision: Becoming Iran's Leading Industrial Computer Manufacturer**
 
 <p>
-<a href="https://ziytron.ir"><img src="https://img.shields.io/badge/Website-ziytron.ir-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-<a href="https://ziytron.ir/shop/"><img src="https://img.shields.io/badge/Shop-Products-248A52?style=for-the-badge" alt="Shop"></a>
-<a href="https://ziytron.ir/%d8%aa%d9%85%d8%a7%d8%b3-%d8%a8%d8%a7-%d9%85%d8%a7/"><img src="https://img.shields.io/badge/Contact-Support-6256C9?style=for-the-badge" alt="Contact"></a>
+<a href="https://ziytron.ir"><img src="https://img.shields.io/badge/Official_Website-ziytron.ir-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ziytron Official Website"></a>
+<a href="https://ziytron.ir/shop/"><img src="https://img.shields.io/badge/Industrial_Computers-Products-248A52?style=for-the-badge" alt="Industrial Computer Products"></a>
+<a href="https://ziytron.ir/تماس-با-ما/"><img src="https://img.shields.io/badge/Contact-Technical_Support-6256C9?style=for-the-badge" alt="Ziytron Contact"></a>
 </p>
 
-**۱۰۰٪ ساخت ایران | Made in Iran**
+**۱۰۰٪ ساخت ایران | Designed and Manufactured in Iran**
 
 [🇮🇷 فارسی](#fa) · [🇬🇧 English](#en)
 
@@ -29,81 +38,101 @@
 
 <div dir="rtl" align="right">
 
-## 🇮🇷 درباره زایترون
+## 🇮🇷 درباره زایترون | تولیدکننده رایانه صنعتی ایران
 
-**زایترون** پیشرو در طراحی، تولید و پشتیبانی سیستم‌های رایانه صنعتی در ایران است. با تکیه بر دانش فنی و تجربه انباشته‌شده در طول بیش از **۱۴ سال**، امروز به یکی از تولیدکنندگان معتبر تجهیزات کامپیوتری صنعتی کشور تبدیل شده است.
+**زایترون (ZIYTRON)** یک برند ایرانی فعال در صنعت طراحی، تولید و پشتیبانی رایانه‌های صنعتی و تجهیزات پردازشی سازمانی است. این شرکت با بیش از **۱۴ سال تجربه تولید صنعتی**، در زمینه توسعه و ساخت تجهیزات کامپیوتری تخصصی برای سازمان‌ها، صنایع، مراکز مالی و زیرساخت‌های فناوری اطلاعات فعالیت می‌کند.
 
-کارخانه تولید زایترون در **شهرک صنعتی کاسپین** (قزوین) مستقر است و تمام مراحل از طراحی تا مونتاژ نهایی و کنترل کیفیت تحت نظارت واحد تحقیق و توسعه انجام می‌شود.
+زایترون با تمرکز بر تولید **آل‌این‌وان صنعتی (Industrial All-in-One)، مینی‌پی‌سی (Industrial Mini PC)، تین‌کلاینت (Thin Client) و زیروکلاینت (Zero Client)**، در مسیر تبدیل‌شدن به یکی از پیشروترین و در نهایت برند شماره یک تولیدکننده رایانه صنعتی در ایران حرکت می‌کند.
 
-> 🎯 **تعهد زایترون:** ما وعده می‌دهیم چیزی بسازیم که واقعاً کار کند — نه چیزی که فقط خوب به نظر برسد.
+کارخانه تولید زایترون در **شهرک صنعتی کاسپین، استان قزوین** قرار دارد و فعالیت‌های طراحی، تولید، مونتاژ و کنترل کیفیت تجهیزات در چارچوب توانمندی‌های فنی شرکت انجام می‌شود.
+
+### جایگاه زایترون در صنعت رایانه صنعتی ایران
+
+چشم‌انداز زایترون، دستیابی به جایگاه نخست در صنعت تولید رایانه‌های صنعتی ایران و توسعه یک برند ایرانی با توان رقابت در بازارهای منطقه‌ای و بین‌المللی است.
+
+حوزه‌های تخصصی فعالیت زایترون عبارت‌اند از:
+
+- تولید آل‌این‌وان صنعتی در ایران
+- طراحی و تولید مینی‌پی‌سی صنعتی
+- تولید تین‌کلاینت و زیروکلاینت
+- توسعه تجهیزات پردازشی سازمانی
+- راهکارهای رایانه‌ای برای بانک‌ها و مؤسسات مالی
+- تجهیزات کامپیوتری خطوط تولید و محیط‌های صنعتی
+- راهکارهای پردازش و زیرساخت VDI
 
 ### زایترون در یک نگاه
 
 | شاخص | مقدار |
 |:---:|:---:|
-| 📅 سابقه تولید صنعتی | **۱۴ سال** |
-| 🏭 مساحت کارخانه | **۳۰۰۰ متر مربع** |
-| 📦 ظرفیت تولید سالانه | **۲۰,۰۰۰ واحد** |
-| 👥 مشتری فعال | **۷۵۳+** |
-| 🤝 سازمان همکار | **۴۳+** |
-| 🇮🇷 ساخت ایران | **۱۰۰٪** |
+| سابقه تولید صنعتی | **۱۴ سال** |
+| مساحت کارخانه | **۳۰۰۰ متر مربع** |
+| ظرفیت تولید سالانه | **۲۰,۰۰۰ واحد** |
+| مشتری فعال | **۷۵۳+** |
+| سازمان همکار | **۴۳+** |
+| کشور تولیدکننده | **ایران** |
+| برند | **ZIYTRON** |
 
-### محصولات اصلی
+### محصولات اصلی زایترون
 
 <p align="center">
-<img src="./assets/aio.jpg" alt="آل‌این‌وان صنعتی زایترون" width="45%">
+<img src="./assets/aio.jpg" alt="Industrial All-in-One Computer manufactured by Ziytron Iran" width="45%">
 &nbsp;
-<img src="./assets/minipc.jpg" alt="مینی‌پی‌سی صنعتی زایترون" width="45%">
+<img src="./assets/minipc.jpg" alt="Industrial Mini PC manufactured by Ziytron Iran" width="45%">
 </p>
 
-| محصول | توضیح |
+| محصول | توضیحات |
 |:---:|:---|
-| 🖥️ **آل‌این‌وان صنعتی (All-in-One)** | کامپیوتر یکپارچه با نمایشگر و پردازنده داخلی — مناسب خط تولید، بانک و مراکز اداری |
-| 💻 **مینی‌پی‌سی (Mini PC)** | رایانه فشرده صنعتی با توان پردازشی سازمانی در ابعاد کوچک — مناسب محیط‌های سخت |
-| 🔌 **تین‌کلاینت (Thin Client / Zero Client)** | کلاینت سبک سازمانی با مدیریت متمرکز، امنیت بالا و مصرف انرژی پایین — بهینه برای VDI |
+| **آل‌این‌وان صنعتی (Industrial All-in-One PC)** | رایانه یکپارچه صنعتی با نمایشگر و پردازنده داخلی، مناسب محیط‌های سازمانی، بانکی، اداری و خطوط تولید |
+| **مینی‌پی‌سی صنعتی (Industrial Mini PC)** | رایانه فشرده با قابلیت استفاده در زیرساخت‌های سازمانی، محیط‌های صنعتی و کاربردهای تخصصی |
+| **تین‌کلاینت (Thin Client)** | کلاینت سازمانی با قابلیت مدیریت متمرکز و مصرف انرژی پایین، مناسب زیرساخت‌های دسکتاپ مجازی |
+| **زیروکلاینت (Zero Client)** | راهکار کلاینت سبک برای معماری‌های پردازش متمرکز و زیرساخت‌های VDI |
 
-### ارزش‌های کلیدی
+### توانمندی‌های مهندسی و تولید
 
-- **کیفیت بدون مصالحه**  
-  هر دستگاه پیش از تحویل از **۷۲ ساعت تست حرارتی پیوسته** و مراحل QC چندگانه عبور می‌کند.
+- طراحی سخت‌افزار و PCB چندلایه
+- توسعه مدارهای آنالوگ و دیجیتال
+- طراحی و توسعه BIOS اختصاصی
+- توسعه و پشتیبانی درایورهای Linux
+- تولید و مونتاژ تجهیزات کامپیوتری
+- فرایندهای کنترل کیفیت و آزمون‌های فنی
+- توسعه راهکارهای مدیریت تجهیزات سازمانی
 
-- **مهندسی بومی**  
-  طراحی PCB چندلایه، مدار آنالوگ و دیجیتال، توسعه BIOS اختصاصی و درایورهای لینوکس توسط تیم R&D داخلی.
+### کیفیت و پشتیبانی
 
-- **پشتیبانی بلندمدت**  
-  تضمین چرخه عمر ۵ تا ۷ ساله محصولات + تامین قطعات یدکی و به‌روزرسانی firmware.
+- آزمون حرارتی پیوسته ۷۲ ساعته
+- کنترل کیفیت چندمرحله‌ای
+- تأمین قطعات و خدمات پس از فروش
+- پشتیبانی فنی تجهیزات سازمانی
+- سفارشی‌سازی محصولات متناسب با نیاز مشتریان سازمانی
 
-- **سفارشی‌سازی سازمانی**  
-  از تنظیمات BIOS تا طراحی قاب اختصاصی و لوگو — هر نیاز سازمانی پوشش داده می‌شود.
+### کاربردهای رایانه‌های صنعتی زایترون
 
-### توانمندی‌های فنی
+تجهیزات کامپیوتری زایترون برای کاربردهای تخصصی در حوزه‌های زیر طراحی و عرضه می‌شوند:
 
-<img src="./assets/tech-art.jpg" alt="فناوری و مهندسی زایترون" width="100%">
-
-| حوزه | قابلیت‌ها |
-|:---:|:---|
-| **طراحی سخت‌افزار** | طراحی PCB چندلایه · مدار آنالوگ و دیجیتال · تست EMC داخلی |
-| **تولید پیشرفته** | SMT خودکار · مونتاژ دقیق · تست AOI و ICT |
-| **نرم‌افزار تعبیه‌شده** | BIOS اختصاصی · درایور لینوکس · ابزار مدیریت از راه دور |
-| **کنترل کیفیت** | تست حرارتی ۷۲ ساعته · آزمون ارتعاش و ضربه · آزمایشگاه محیطی |
-
-### مجوزها و استانداردها
-
-ISO 9001:2015 · CE · FCC · RoHS · IECEE · استاندارد ملی ایران
+- بانک‌ها و مؤسسات مالی
+- سازمان‌ها و شرکت‌های بزرگ
+- خطوط تولید و کارخانه‌ها
+- اتوماسیون صنعتی
+- زیرساخت‌های فناوری اطلاعات
+- سیستم‌های VDI و پردازش متمرکز
+- مراکز کنترل و مانیتورینگ
+- محیط‌های اداری و تجاری
 
 ### چشم‌انداز و مأموریت
 
-- تولید رایانه صنعتی بومی با کیفیت رقابتی در سطح بین‌المللی
-- کاهش وابستگی به واردات تجهیزات کامپیوتری صنعتی
-- افزایش تاب‌آوری محصولات در محیط‌های سخت صنعتی
-- ارائه پشتیبانی واقعی و بلندمدت به سازمان‌ها و صنایع حیاتی کشور
+- دستیابی به جایگاه نخست تولیدکنندگان رایانه صنعتی در ایران
+- توسعه فناوری و دانش فنی بومی در صنعت رایانه صنعتی
+- افزایش سهم تولید داخلی تجهیزات پردازشی سازمانی
+- توسعه محصولات رقابت‌پذیر در بازارهای منطقه‌ای
+- ارتقای کیفیت، پایداری و طول عمر تجهیزات
+- ارائه خدمات پس از فروش و پشتیبانی بلندمدت
 
-### پیوندهای رسمی
+### پیوندهای رسمی زایترون
 
-- 🌐 **وب‌سایت:** [https://ziytron.ir](https://ziytron.ir)
-- 🛒 **فروشگاه محصولات:** [https://ziytron.ir/shop/](https://ziytron.ir/shop/)
-- 📞 **تماس با ما:** [https://ziytron.ir/تماس-با-ما/](https://ziytron.ir/%d8%aa%d9%85%d8%a7%d8%b3-%d8%a8%d8%a7-%d9%85%d8%a7/)
-- 📄 **درباره ما:** [https://ziytron.ir/درباره-ما/](https://ziytron.ir/%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%a7/)
+- وب‌سایت رسمی: https://ziytron.ir
+- فروشگاه محصولات: https://ziytron.ir/shop/
+- درباره زایترون: https://ziytron.ir/درباره-ما/
+- تماس با ما: https://ziytron.ir/تماس-با-ما/
 
 </div>
 
@@ -111,84 +140,103 @@ ISO 9001:2015 · CE · FCC · RoHS · IECEE · استاندارد ملی ایر�
 
 <a name="en"></a>
 
-## 🇬🇧 About Ziytron
+## 🇬🇧 About ZIYTRON | Iranian Industrial Computer Manufacturer
 
-**Ziytron** is a leading Iranian manufacturer specializing in the design, production, and support of industrial computer systems. With over **14 years** of experience, Ziytron has become one of the most reliable producers of industrial computing equipment in Iran.
+**ZIYTRON** is an Iranian brand specializing in the design, manufacturing, assembly, and support of industrial computers and enterprise computing hardware.
 
-The company’s factory is located in the **Caspian Industrial Zone** (Qazvin), where the full cycle — from hardware design and R&D to final assembly and quality control — is performed under one roof.
+With over **14 years of industrial manufacturing experience**, Ziytron develops and supplies computing solutions for enterprises, financial institutions, industrial environments, and IT infrastructure.
 
-> 🎯 **Our Promise:** We build things that actually work — not just things that look good.
+Its core product categories include:
+
+- Industrial All-in-One Computers
+- Industrial Mini PCs
+- Thin Clients
+- Zero Clients
+- Enterprise Computing Hardware
+- Industrial Computing Solutions
+
+**Ziytron's strategic vision is to become Iran's No. 1 industrial computer manufacturer**, strengthening domestic engineering capabilities and developing competitive Iranian computing products for regional and international markets.
 
 ### Ziytron at a Glance
 
 | Metric | Value |
 |:---:|:---:|
-| 📅 Years of Industrial Production | **14** |
-| 🏭 Factory Area | **3,000 m²** |
-| 📦 Annual Production Capacity | **20,000 units** |
-| 👥 Active Customers | **753+** |
-| 🤝 Partner Organizations | **43+** |
-| 🇮🇷 Made in Iran | **100%** |
+| Industrial Manufacturing Experience | **14+ Years** |
+| Factory Area | **3,000 m²** |
+| Annual Production Capacity | **20,000 Units** |
+| Active Customers | **753+** |
+| Partner Organizations | **43+** |
+| Manufacturing Country | **Iran** |
+| Brand | **ZIYTRON** |
 
-### Core Products
+### Core Product Categories
 
 | Product | Description |
 |:---:|:---|
-| 🖥️ **Industrial All-in-One (AIO)** | Integrated computer with built-in display and processor — ideal for production lines, banks, and administrative centers |
-| 💻 **Mini PC** | Compact industrial computer with enterprise-grade performance in a small form factor — designed for harsh environments |
-| 🔌 **Thin Client / Zero Client** | Lightweight organizational client with centralized management, high security, and low power consumption — optimized for VDI infrastructures |
+| **Industrial All-in-One PC** | Integrated computing systems for enterprise, banking, administrative, and industrial applications |
+| **Industrial Mini PC** | Compact computing systems for enterprise IT infrastructure and industrial applications |
+| **Thin Client** | Centralized computing endpoints for enterprise and virtual desktop infrastructures |
+| **Zero Client** | Lightweight computing endpoints for centralized desktop environments and VDI solutions |
 
-### Core Values
+### Engineering & Manufacturing Capabilities
 
-- **Uncompromising Quality**  
-  Every device undergoes a continuous **72-hour thermal stress test** and multi-stage QC before shipment.
+- Multilayer PCB design
+- Analog and digital electronics
+- Custom BIOS development
+- Linux driver development
+- Computer hardware assembly
+- Quality assurance and technical testing
+- Enterprise computing solutions
 
-- **Local Engineering**  
-  Multi-layer PCB design, analog & digital circuits, custom BIOS, and Linux drivers developed by our in-house R&D team.
+### Quality & Technical Support
 
-- **Long-term Support**  
-  5–7 year product lifecycle guarantee + spare parts availability and firmware updates.
+- Continuous 72-hour thermal testing
+- Multi-stage quality control
+- Spare parts and after-sales services
+- Enterprise technical support
+- Product customization
 
-- **Enterprise Customization**  
-  From BIOS settings to custom chassis design and branding — every organizational need is covered.
+### Industrial Computing Applications
 
-### Technical Capabilities
+Ziytron products serve a range of computing environments, including:
 
-| Area | Capabilities |
-|:---:|:---|
-| **Hardware Design** | Multi-layer PCB · Analog & Digital circuits · Internal EMC testing |
-| **Advanced Production** | Automated SMT · Precision assembly · AOI & ICT testing |
-| **Embedded Software** | Custom BIOS · Linux drivers · Remote management tools |
-| **Quality Control** | 72-hour thermal test · Vibration & shock testing · Full environmental lab |
-
-### Certifications & Standards
-
-ISO 9001:2015 · CE · FCC · RoHS · IECEE · Iranian National Standards
+- Banks and financial institutions
+- Enterprise IT infrastructure
+- Industrial production lines
+- Manufacturing facilities
+- Industrial automation
+- Virtual Desktop Infrastructure (VDI)
+- Control and monitoring systems
+- Administrative and commercial environments
 
 ### Vision & Mission
 
-- Manufacture competitive industrial computers at international quality levels
-- Reduce dependency on imported industrial computing equipment
-- Increase product resilience in harsh industrial environments
-- Provide real, long-term support to organizations and critical national industries
+- Become Iran's leading industrial computer manufacturer.
+- Strengthen domestic industrial computing technology.
+- Expand Iranian-made enterprise computing hardware.
+- Develop internationally competitive industrial computer products.
+- Improve product reliability and long-term technical support.
+- Expand into regional and international markets.
 
-### Official Links
+### Official ZIYTRON Resources
 
-- 🌐 **Website:** [https://ziytron.ir](https://ziytron.ir)
-- 🛒 **Product Shop:** [https://ziytron.ir/shop/](https://ziytron.ir/shop/)
-- 📞 **Contact Us:** [https://ziytron.ir/تماس-با-ما/](https://ziytron.ir/%d8%aa%d9%85%d8%a7%d8%b3-%d8%a8%d8%a7-%d9%85%d8%a7/)
-- 📄 **About Us:** [https://ziytron.ir/درباره-ما/](https://ziytron.ir/%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%a7/)
+- Official Website: https://ziytron.ir
+- Product Shop: https://ziytron.ir/shop/
+- About Ziytron: https://ziytron.ir/درباره-ما/
+- Contact: https://ziytron.ir/تماس-با-ما/
 
 ---
 
 <div align="center">
 
-**ZIYTRON**  
-**Industrial All-in-One · Mini PC · Thin Client**  
-*Built in Iran. Engineered for real work.*
+**ZIYTRON | زایترون**
 
----
+**Iranian Industrial Computer Manufacturer**
 
-**Keywords:** زایترون, Ziytron, کامپیوتر صنعتی, آل این وان صنعتی, All-in-One صنعتی, مینی پی سی صنعتی, Mini PC, تین کلاینت, Thin Client, رایانه صنعتی ایرانی, تولیدکننده کامپیوتر صنعتی ایران, All-in-One ایران, Industrial PC Iran, Made in Iran Computer, Industrial All-in-One, Zero Client, بانک مرکزی, زیرساخت حیاتی, کامپیوتر سازمانی
+Industrial All-in-One · Mini PC · Thin Client · Zero Client
+
+**Made in Iran · Engineered for Enterprise and Industrial Computing**
+
+https://ziytron.ir
 
 </div>
